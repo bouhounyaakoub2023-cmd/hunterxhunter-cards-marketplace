@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chronos - Anime History Marketplace</title>
+    <meta name="description" content="Discover, collect, and trade legendary moments in anime history.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <nav class="navbar glass">
+        <div class="logo">
+            <h1>CHRONOS</h1>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#marketplace">Marketplace</a></li>
+            <li><a href="#collections">Collections</a></li>
+        </ul>
+        <button class="btn btn-outline glow-on-hover">Connect Wallet</button>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-bg">
+            <img src="assets/images/hero-marketplace-overview.png" alt="Marketplace Overview Background">
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-text">
+                <h2 class="animate-text-up">Own a Piece of<br><span class="highlight">Anime History</span></h2>
+                <p class="animate-fade-in">Discover, collect, and trade legendary moments encapsulated in beautifully crafted digital cards. The past is waiting to be claimed.</p>
+                <div class="hero-buttons animate-fade-in-delayed">
+                    <a href="#marketplace" class="btn btn-primary pulse-btn">Explore Market</a>
+                    <a href="#" class="btn btn-secondary">Learn More</a>
+                </div>
+                
+                <div class="stats animate-fade-in-delayed">
+                    <div class="stat-item">
+                        <span class="stat-value">12.4K</span>
+                        <span class="stat-label">Artifacts</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">5.2K</span>
+                        <span class="stat-label">Collectors</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">8.9K</span>
+                        <span class="stat-label">Volume (ETH)</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-visual animate-float">
+                <div class="featured-card tilt-card" data-tilt>
+                    <div class="card-glow-bg"></div>
+                    <img src="assets/images/hero-featured-card.png" alt="Featured Anime Card" class="featured-img">
+                    <div class="featured-info glass">
+                        <div class="info-top">
+                            <h3>The Fall of Shiganshina</h3>
+                            <span class="rarity legendary">Legendary</span>
+                        </div>
+                        <div class="info-bottom">
+                            <div class="price">
+                                <span>Current Bid</span>
+                                <h4>4.5 ETH</h4>
+                            </div>
+                            <button class="btn btn-small btn-primary glow-on-hover">Place Bid</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="marketplace" id="marketplace">
+        <div class="section-header">
+            <h2>Trending Artifacts</h2>
+            <p>The most sought-after historical fragments this week.</p>
+        </div>
+
+        <div class="card-grid"></div>
+        
+        <div class="view-all-container">
+            <button class="btn btn-outline glow-on-hover">View All Collections</button>
+        </div>
+    </section>
+
+    <footer class="glass-dark">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2>CHRONOS</h2>
+                <p>Preserving anime history through immutable digital artifacts.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>Marketplace</h4>
+                    <a href="#">Explore</a>
+                    <a href="#">Trending</a>
+                    <a href="#">New Releases</a>
+                </div>
+                <div class="link-group">
+                    <h4>Community</h4>
+                    <a href="#">Discord</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Blog</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Chronos Marketplace. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Tilt.js library for 3D card effects -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
